@@ -121,7 +121,7 @@ Settings screen, built with [Miuix](https://github.com/compose-miuix-ui/miuix) (
 1. Install the APK.
 2. Enable the module in LSPosed; the scope is fixed to 1DM+.
 3. Force stop 1DM+ and open it again.
-4. To customize, open **1DM+ M3 Expressive Theme** from the launcher: pick a color, drag the radius
+4. To customize, open **idm+动态莫奈取色模块** from the launcher: pick a color, drag the radius
    and curvature sliders, toggle AMOLED if wanted, then tap **Save and apply**.
 
 ## How it is built
