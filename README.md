@@ -1,16 +1,21 @@
 # 1DM+ 动态配色（M3 Expressive 主题）
 
+<p>
+  <img alt="android" src="https://img.shields.io/badge/Android-10+-374151?style=flat-square">
+  <img alt="lsposed" src="https://img.shields.io/badge/LibXposed-API_102-7c3aed?style=flat-square">
+  <img alt="version" src="https://img.shields.io/badge/version-1.2.1-2563eb?style=flat-square">
+  <img alt="target" src="https://img.shields.io/badge/1DM+-18.2-0891b2?style=flat-square">
+  <img alt="scope" src="https://img.shields.io/badge/scope-idm.internet.download.manager.plus-1f2937?style=flat-square">
+</p>
+
 **简体中文** | [English](README.en.md)
 
 给 **1DM+**（`idm.internet.download.manager.plus`，IDM 下载管理器）做 **Material 3 Expressive / Material You 动态配色**
 的 **LSPosed 模块**：颜色跟随壁纸（莫奈取色），弹窗换成 G2 连续曲率（squircle）圆角，
 圆角半径与曲率指数都能调，支持深色模式与 AMOLED 纯黑。设置界面用原生 **Miuix** 组件。
 
-全部功能由单个 LSPosed 模块实现 —— 不用 RRO overlay，不用改 APK，也不用 Magisk / KernelSU 模块，
+全部功能都在一个 LSPosed 模块里，不用 RRO overlay，不改 APK，也不需要 Magisk / KernelSU 模块；
 停用模块并重启应用即可完全恢复原样。
-
-> 关键词：1DM+ · IDM · 下载管理器 · 动态配色 · 莫奈取色 · Material You · M3 Expressive ·
-> 深色模式 · 圆角 · 连续曲率 · squircle · AMOLED · LSPosed · LibXposed API 102
 
 ## 作用域
 
