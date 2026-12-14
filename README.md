@@ -34,9 +34,11 @@
 |---|---|
 | ![Toolbar](docs/toolbar.png) | ![Dialog](docs/dialog.png) |
 
-设置界面，使用 [Miuix](https://github.com/compose-miuix-ui/miuix)（Compose Multiplatform）构建：
+设置界面基于 **[COUI-Kit](https://github.com/ItosEO/COUI-Kit)**（ColorOS 凝光视效）重写，底部为悬浮胶囊导航：
 
-![Settings](docs/settings.png)
+| 浅色 · 设置 | 深色 · 设置 |
+|---|---|
+| ![Settings](docs/settings.png) | ![Settings dark](docs/settings-dark.png) |
 
 ## 下载
 
@@ -96,11 +98,16 @@
 
   实测值普遍比理论小 0–3px，是抗锯齿边缘按「纯卡片色」判定的取整误差。
 
-### 深色模式与 AMOLED
+### 深色模式
 
 - 跟随系统深浅色，语义令牌自动切到 `_dark` 一组。
-- 额外的 **AMOLED 纯黑** 开关：深色模式下把 `surface` / `surface_low` 压到 `#000000`、
-  `surface_high`（卡片、弹窗）压到 `#101010`，主界面纯黑省电，卡片仍能分辨层次。
+- 设置界面同样跟随：自绘背景 + 沉浸式系统栏，深浅色切换不会出现白底黑字。
+
+### 设置界面（COUI-Kit）
+
+- 分组卡片、开关、滑条、胶囊按钮全部来自 COUI-Kit，底部是悬浮胶囊导航（设置 / 关于）。
+- **关于页**：作者 GitHub、酷安、模块仓库主页，以及「检查更新」（读取 GitHub Releases 的最新 tag）。
+- Android 12+ 使用新界面；Android 10/11 自动回落到旧界面，功能一致。
 
 ### 兼容旧系统
 

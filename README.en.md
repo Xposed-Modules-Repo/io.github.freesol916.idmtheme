@@ -27,9 +27,11 @@ Disable the module and restart the app to get the original look back.
 |---|---|
 | ![Toolbar](docs/toolbar.png) | ![Dialog](docs/dialog.png) |
 
-Settings screen, built with [Miuix](https://github.com/compose-miuix-ui/miuix) (Compose Multiplatform):
+Settings screen rebuilt with **[COUI-Kit](https://github.com/ItosEO/COUI-Kit)**, floating capsule navigation at the bottom:
 
-![Settings](docs/settings.png)
+| Light · Settings | Dark · Settings |
+|---|---|
+| ![Settings](docs/settings.png) | ![Settings dark](docs/settings-dark.png) |
 
 ## Downloads
 
@@ -90,11 +92,18 @@ Settings screen, built with [Miuix](https://github.com/compose-miuix-ui/miuix) (
 
   Measured values run 0–3px below theory: the anti-aliased edge is detected against the exact card color.
 
-### Dark mode and AMOLED
+### Dark mode
 
 - Follows the system light/dark setting; semantic tokens switch to the `_dark` set automatically.
-- Optional **AMOLED black** switch: in dark mode `surface` / `surface_low` are forced to `#000000`
-  and `surface_high` (cards, dialogs) to `#101010` — a true-black list that still keeps card layering.
+- The settings screen follows as well: self-drawn background + edge-to-edge system bars.
+
+### Settings UI (COUI-Kit)
+
+- Group cards, switches, sliders and capsule buttons come from COUI-Kit; the bottom is a floating
+  capsule navigation bar (Settings / About).
+- **About page**: author GitHub, Coolapk, module repository, and a *Check for updates* entry that reads
+  the latest tag from GitHub Releases.
+- Android 12+ gets the new UI; Android 10/11 falls back to the previous one.
 
 ### Older Android versions
 
