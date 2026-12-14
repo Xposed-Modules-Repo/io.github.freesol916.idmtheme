@@ -1,11 +1,14 @@
 # 1DM+ 动态配色（M3 Expressive 主题）
 
-<p>
-  <img alt="android" src="https://img.shields.io/badge/Android-10+-374151?style=flat-square">
-  <img alt="lsposed" src="https://img.shields.io/badge/LibXposed-API_102-7c3aed?style=flat-square">
-  <img alt="version" src="https://img.shields.io/badge/version-1.2.1-2563eb?style=flat-square">
-  <img alt="target" src="https://img.shields.io/badge/1DM+-18.2-0891b2?style=flat-square">
-  <img alt="scope" src="https://img.shields.io/badge/scope-idm.internet.download.manager.plus-1f2937?style=flat-square">
+<p align="center">
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.freesol916.idmtheme/releases/latest">
+    <img alt="Release" src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.freesol916.idmtheme?style=for-the-badge&labelColor=0d1117&color=00e5ff&logo=github&logoColor=white">
+  </a>
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.freesol916.idmtheme/releases">
+    <img alt="Downloads" src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.freesol916.idmtheme/total?style=for-the-badge&labelColor=0d1117&color=39ff88&logo=android&logoColor=white">
+  </a>
+  <img alt="LSPosed" src="https://img.shields.io/badge/LSPosed-API%20102-a855f7?style=for-the-badge&labelColor=0d1117">
+  <img alt="Target" src="https://img.shields.io/badge/1DM%2B-22d3ee?style=for-the-badge&labelColor=0d1117">
 </p>
 
 **简体中文** | [English](README.en.md)
