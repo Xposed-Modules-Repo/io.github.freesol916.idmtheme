@@ -1,4 +1,4 @@
-# 1DM+ Dynamic Colors (M3 Expressive theme)
+# Monet 1dm+
 
 [简体中文](README.md) | **English**
 

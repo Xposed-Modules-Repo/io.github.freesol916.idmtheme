@@ -1,4 +1,4 @@
-# 1DM+ 动态配色（M3 Expressive 主题）
+# Monet 1dm+ · 1dm+ 莫奈取色
 
 <p align="center">
   <a href="https://github.com/Xposed-Modules-Repo/io.github.freesol916.idmtheme/releases/latest">
