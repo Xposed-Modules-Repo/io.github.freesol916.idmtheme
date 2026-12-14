@@ -13,6 +13,8 @@
 
 **简体中文** | [English](README.en.md)
 
+<img src="docs/icon.png" width="96" alt="icon">
+
 给 **1DM+**（`idm.internet.download.manager.plus`，IDM 下载管理器）做 **Material 3 Expressive / Material You 动态配色**
 的 **LSPosed 模块**：颜色跟随壁纸（莫奈取色），弹窗换成 G2 连续曲率（squircle）圆角，
 圆角半径与曲率指数都能调，支持深色模式与 AMOLED 纯黑。设置界面用原生 **Miuix** 组件。

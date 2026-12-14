@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **English**
 
+<img src="docs/icon.png" width="96" alt="icon">
+
 An **LSPosed module** that gives **1DM+** (`idm.internet.download.manager.plus`, a download manager)
 **Material 3 Expressive / Material You dynamic color**: wallpaper-based (Monet) colors, G2 continuous-curvature
 (squircle) dialogs, adjustable corner radius *and* curvature exponent, dark mode and AMOLED black.
