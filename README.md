@@ -17,7 +17,7 @@
 
 给 **1DM+**（`idm.internet.download.manager.plus`，IDM 下载管理器）做 **Material 3 Expressive / Material You 动态配色**
 的 **LSPosed 模块**：颜色跟随壁纸（莫奈取色），弹窗换成 G2 连续曲率（squircle）圆角，
-圆角半径与曲率指数都能调，支持深色模式与 AMOLED 纯黑。设置界面用原生 **Miuix** 组件。
+圆角半径与曲率指数都能调，支持深色模式与沉浸式界面。设置界面基于 **COUI-Kit**（ColorOS 凝光视效）。
 
 全部功能都在一个 LSPosed 模块里，不用 RRO overlay，不改 APK，也不需要 Magisk / KernelSU 模块；
 停用模块并重启应用即可完全恢复原样。
@@ -28,9 +28,9 @@
 
 ## 截图
 
-| 浅色 · 动态配色列表 | 深色 · AMOLED 纯黑弹窗 |
+| 浅色 · 动态配色列表 | 深色 · 下载弹窗 |
 |---|---|
-| ![浅色列表](docs/list-light.png) | ![AMOLED 弹窗](docs/dialog-dark.png) |
+| ![浅色列表](docs/list-light.png) | ![深色弹窗](docs/dialog-dark.png) |
 
 | 动态配色工具栏（跟随壁纸） | G2 连续曲率下载弹窗 |
 |---|---|
@@ -46,7 +46,7 @@
 
 | 文件 | 说明 |
 |---|---|
-| **[1dm-theme-1.2.apk](https://github.com/Xposed-Modules-Repo/io.github.freesol916.idmtheme/releases/latest)** | 本模块（LSPosed），装完在 LSPosed 里启用即可 |
+| **[最新版 APK](https://github.com/Xposed-Modules-Repo/io.github.freesol916.idmtheme/releases/latest)** | 本模块（LSPosed），装完在 LSPosed 里启用即可 |
 
 **目标应用 1DM+** 请从官方渠道安装（本仓库不再分发安装包）：
 
@@ -133,14 +133,16 @@
 1. 安装 APK。
 2. 在 LSPosed 里启用模块（作用域已固定为 1DM+）。
 3. 强制停止 1DM+ 再打开。
-4. 想自定义就打开桌面上的 **idm+动态莫奈取色模块**：选颜色、拖半径与曲率滑块、
-   按需打开 AMOLED，然后点 **保存并应用**。
+4. 想自定义就打开桌面上的 **1dm+莫奈取色**：选颜色、拖半径与曲率滑块，然后点 **保存并应用**；
+   左右滑动可切到「关于」页，里面有作者链接和检查更新。
 
 ## 构建方式
 
-设置界面用 Compose Multiplatform + Miuix，hook 部分仍是纯 Java。
-具体工具链版本和「在 arm64 机器上编 Compose」的几个绕行方案都写在
-[BUILDING.md](BUILDING.md) 里。
+设置界面用 **Jetpack Compose + COUI-Kit**（`io.github.itoseo:coui:17.0.1`），hook 部分仍是纯 Java。
+
+COUI-Kit 要求 Compose 1.13 与 AGP 9.1，而本机工具链是 AGP 8.13 + API 32 的 `android.jar`，
+所以工程里做了几处兼容处理（改写 AAR 的 `aar-metadata`、用 `resolutionStrategy` 统一版本、
+R8 `-dontwarn` 缺失的图形类），细节见 [BUILDING.md](BUILDING.md)。
 
 ## 说明
 

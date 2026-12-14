@@ -6,14 +6,14 @@
 
 An **LSPosed module** that gives **1DM+** (`idm.internet.download.manager.plus`, a download manager)
 **Material 3 Expressive / Material You dynamic color**: wallpaper-based (Monet) colors, G2 continuous-curvature
-(squircle) dialogs, adjustable corner radius *and* curvature exponent, dark mode and AMOLED black.
-The settings screen is built with native **Miuix** components.
+(squircle) dialogs, adjustable corner radius *and* curvature exponent, dark mode with edge-to-edge bars.
+The settings screen is built with **[COUI-Kit](https://github.com/ItosEO/COUI-Kit)**.
 
 Everything lives in a single LSPosed module — no RRO overlay, no patched APK, no Magisk/KernelSU module.
 Disable the module and restart the app to get the original look back.
 
 > Keywords: 1DM+ · IDM · download manager · dynamic color · Monet · Material You · M3 Expressive ·
-> dark mode · rounded corners · continuous curvature · squircle · AMOLED · LSPosed · LibXposed API 102
+> dark mode · rounded corners · continuous curvature · squircle · COUI-Kit · LSPosed · LibXposed API 102
 
 ## Scope
 
@@ -21,9 +21,9 @@ Disable the module and restart the app to get the original look back.
 
 ## Screenshots
 
-| Light · dynamic list | Dark · AMOLED dialog |
+| Light · dynamic list | Dark · download dialog |
 |---|---|
-| ![Light list](docs/list-light.png) | ![AMOLED dialog](docs/dialog-dark.png) |
+| ![Light list](docs/list-light.png) | ![Dark dialog](docs/dialog-dark.png) |
 
 | Themed toolbar (wallpaper colors) | Squircle download dialog |
 |---|---|
@@ -39,7 +39,7 @@ Settings screen rebuilt with **[COUI-Kit](https://github.com/ItosEO/COUI-Kit)**,
 
 | File | What it is |
 |---|---|
-| **[1dm-theme-1.2.apk](https://github.com/Xposed-Modules-Repo/io.github.freesol916.idmtheme/releases/latest)** | The module itself (LSPosed) |
+| **[Latest APK](https://github.com/Xposed-Modules-Repo/io.github.freesol916.idmtheme/releases/latest)** | The module itself (LSPosed) |
 
 **1DM+ (the target app)** is distributed by its author only — get it from an official channel:
 
@@ -132,13 +132,13 @@ Settings screen rebuilt with **[COUI-Kit](https://github.com/ItosEO/COUI-Kit)**,
 1. Install the APK.
 2. Enable the module in LSPosed; the scope is fixed to 1DM+.
 3. Force stop 1DM+ and open it again.
-4. To customize, open **idm+动态莫奈取色模块** from the launcher: pick a color, drag the radius
-   and curvature sliders, toggle AMOLED if wanted, then tap **Save and apply**.
+4. To customize, open **Monet 1dm+** from the launcher: pick a color, drag the radius and curvature
+   sliders, then tap **Save and apply**. Swipe left/right for the About page (links + update check).
 
 ## How it is built
 
-The settings UI is [Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform) with
-Miuix components; the hook code stays plain Java. See [BUILDING.en.md](BUILDING.en.md) for the exact toolchain
+The settings UI is Jetpack Compose + **[COUI-Kit](https://github.com/ItosEO/COUI-Kit)**; the hook code
+stays plain Java. See [BUILDING.en.md](BUILDING.en.md) for the exact toolchain
 and the workarounds needed to build a Compose app on an arm64-only machine.
 
 ## Notes
